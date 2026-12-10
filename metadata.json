@@ -1,0 +1,6 @@
+{
+  "name": "Embeddable RAG AI Chatbot System",
+  "description": "Production-ready embeddable RAG AI chatbot with Supabase vector search, persistent session chat history, n8n lead capture, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
